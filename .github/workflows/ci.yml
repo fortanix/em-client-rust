@@ -58,7 +58,7 @@ jobs:
 
   semver:
     name: Check semver compatibility
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout sources
         uses: actions/checkout@v7
